@@ -349,17 +349,17 @@ MODGO_MODULES =	\
 	go.uber.org/zap										 v1.27.1 \
 	go.yaml.in/yaml/v2									 v2.4.4 \
 	go.yaml.in/yaml/v3									 v3.0.5 \
-	golang.org/x/crypto									 v0.55.0 \
+	golang.org/x/crypto									 v0.57.0 \
 	golang.org/x/exp									 v0.0.0-20240325151524-a685a6edb6d8 \
-	golang.org/x/mod									 v0.38.0 \
-	golang.org/x/net									 v0.58.0 \
+	golang.org/x/mod									 v0.41.0 \
+	golang.org/x/net									 v0.60.0 \
 	golang.org/x/oauth2									 v0.36.0 \
-	golang.org/x/sync									 v0.22.0 \
-	golang.org/x/sys									 v0.47.0 \
-	golang.org/x/term									 v0.45.0 \
-	golang.org/x/text									 v0.41.0 \
+	golang.org/x/sync									 v0.23.0 \
+	golang.org/x/sys									 v0.48.0 \
+	golang.org/x/term									 v0.46.0 \
+	golang.org/x/text									 v0.42.0 \
 	golang.org/x/time									 v0.15.0 \
-	golang.org/x/tools									 v0.48.0 \
+	golang.org/x/tools									 v0.49.0 \
 	golang.org/x/xerrors									 v0.0.0-20200804184101-5ec99f83aff1 \
 	gonum.org/v1/gonum									 v0.17.0 \
 	google.golang.org/api									 v0.287.1 \
@@ -587,6 +587,7 @@ MODGO_MODFILES =	\
 	golang.org/x/crypto									 v0.49.0 \
 	golang.org/x/crypto									 v0.51.0 \
 	golang.org/x/crypto									 v0.53.0 \
+	golang.org/x/crypto									 v0.55.0 \
 	golang.org/x/crypto									 v0.6.0 \
 	golang.org/x/mod									 v0.2.0 \
 	golang.org/x/mod									 v0.21.0 \
@@ -624,6 +625,7 @@ MODGO_MODFILES =	\
 	golang.org/x/net									 v0.55.0 \
 	golang.org/x/net									 v0.56.0 \
 	golang.org/x/net									 v0.57.0 \
+	golang.org/x/net									 v0.58.0 \
 	golang.org/x/net									 v0.6.0 \
 	golang.org/x/oauth2									 v0.19.0 \
 	golang.org/x/oauth2									 v0.28.0 \
@@ -639,6 +641,7 @@ MODGO_MODFILES =	\
 	golang.org/x/sync									 v0.19.0 \
 	golang.org/x/sync									 v0.20.0 \
 	golang.org/x/sync									 v0.21.0 \
+	golang.org/x/sync									 v0.22.0 \
 	golang.org/x/sys									 v0.0.0-20180909124046-d0be0721c37e \
 	golang.org/x/sys									 v0.0.0-20190215142949-d0b11bdaac8a \
 	golang.org/x/sys									 v0.0.0-20190412213103-97732733099d \
@@ -674,6 +677,7 @@ MODGO_MODFILES =	\
 	golang.org/x/sys									 v0.44.0 \
 	golang.org/x/sys									 v0.45.0 \
 	golang.org/x/sys									 v0.46.0 \
+	golang.org/x/sys									 v0.47.0 \
 	golang.org/x/sys									 v0.5.0 \
 	golang.org/x/term									 v0.0.0-20201126162022-7de9c90e9dd1 \
 	golang.org/x/term									 v0.0.0-20210927222741-03fcf44c2211 \
@@ -699,6 +703,7 @@ MODGO_MODFILES =	\
 	golang.org/x/text									 v0.37.0 \
 	golang.org/x/text									 v0.38.0 \
 	golang.org/x/text									 v0.40.0 \
+	golang.org/x/text									 v0.41.0 \
 	golang.org/x/text									 v0.7.0 \
 	golang.org/x/time									 v0.12.0 \
 	golang.org/x/time									 v0.5.0 \
@@ -711,7 +716,6 @@ MODGO_MODFILES =	\
 	golang.org/x/tools									 v0.1.12 \
 	golang.org/x/tools									 v0.26.0 \
 	golang.org/x/tools									 v0.41.0 \
-	golang.org/x/tools									 v0.47.0 \
 	golang.org/x/xerrors									 v0.0.0-20190717185122-a985d3407aa7 \
 	golang.org/x/xerrors									 v0.0.0-20191011141410-1b5146add898 \
 	golang.org/x/xerrors									 v0.0.0-20191204190536-9bdfabe68543 \
