@@ -1,7 +1,7 @@
 COMMENT =	general purpose file previewer
 
 MODGO_MODNAME =	github.com/doronbehar/pistol
-MODGO_VERSION =	v0.6.0
+MODGO_VERSION =	v0.6.1
 
 DISTNAME =	pistol-${MODGO_VERSION}
 
@@ -14,7 +14,7 @@ MAINTAINER =	Igor Zornik <mocheryl@mocheryl.org>
 # MIT
 PERMIT_PACKAGE =	Yes
 
-WANTLIB +=	c magic pthread
+WANTLIB += c magic pthread
 
 BUILD_DEPENDS =	textproc/asciidoctor
 

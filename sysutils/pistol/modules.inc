@@ -14,11 +14,11 @@ MODGO_MODULES =	\
 	github.com/!s!t!a!r!r!y-!s/zip								 v0.2.3 \
 	github.com/adrg/xdg									 v0.5.3 \
 	github.com/alecthomas/assert/v2								 v2.11.0 \
-	github.com/alecthomas/chroma/v2								 v2.27.0 \
-	github.com/alecthomas/repr								 v0.5.2 \
+	github.com/alecthomas/chroma/v3								 v3.1.1 \
+	github.com/alecthomas/repr								 v0.5.4 \
 	github.com/alexflint/go-arg								 v1.6.1 \
 	github.com/alexflint/go-scalar								 v1.2.0 \
-	github.com/andybalholm/brotli								 v1.2.6 \
+	github.com/andybalholm/brotli								 v1.3.0 \
 	github.com/bodgit/plumbing								 v1.3.0 \
 	github.com/bodgit/sevenzip								 v1.6.5 \
 	github.com/bodgit/windows								 v1.0.1 \
@@ -26,7 +26,7 @@ MODGO_MODULES =	\
 	github.com/clipperhouse/uax29/v2							 v2.7.0 \
 	github.com/cncf/xds/go									 v0.0.0-20251022180443-0feb69152e9f \
 	github.com/davecgh/go-spew								 v1.1.1 \
-	github.com/dlclark/regexp2/v2								 v2.8.4 \
+	github.com/dlclark/regexp2/v2								 v2.14.0 \
 	github.com/doronbehar/magicmime								 v0.1.1-0.20211127135329-3de4ff29dc49 \
 	github.com/dsnet/compress								 v0.0.2-0.20230904184137-39efe44ab707 \
 	github.com/dsnet/golib									 v0.0.0-20171103203638-1ea166775780 \
@@ -50,19 +50,20 @@ MODGO_MODULES =	\
 	github.com/googleapis/gax-go/v2								 v2.16.0 \
 	github.com/hashicorp/golang-lru/v2							 v2.0.7 \
 	github.com/hexops/gotextdiff								 v1.0.3 \
-	github.com/jedib0t/go-pretty/v6								 v6.8.3 \
-	github.com/klauspost/compress								 v1.20.1 \
+	github.com/jedib0t/go-pretty/v6								 v6.9.6 \
+	github.com/klauspost/compress								 v1.20.5 \
 	github.com/klauspost/cpuid								 v1.2.0 \
-	github.com/klauspost/pgzip								 v1.2.7 \
+	github.com/klauspost/cpuid/v2								 v2.4.2 \
+	github.com/klauspost/pgzip								 v1.3.0 \
 	github.com/mattn/go-colorable								 v0.1.16 \
 	github.com/mattn/go-isatty								 v0.0.24 \
-	github.com/mattn/go-runewidth								 v0.0.31 \
+	github.com/mattn/go-runewidth								 v0.0.33 \
 	github.com/mholt/archives								 v0.1.5 \
 	github.com/mikelolasagasti/xz								 v1.0.1 \
-	github.com/minio/minlz									 v1.2.2 \
-	github.com/nwaples/rardecode/v2								 v2.4.3 \
+	github.com/minio/minlz									 v1.3.3 \
+	github.com/nwaples/rardecode/v2								 v2.4.6 \
 	github.com/nwidger/jsoncolor								 v0.3.2 \
-	github.com/pierrec/lz4/v4								 v4.1.33 \
+	github.com/pierrec/lz4/v4								 v4.1.35 \
 	github.com/pkg/profile									 v1.7.0 \
 	github.com/planetscale/vtprotobuf							 v0.6.1-0.20240319094008-0393e58bdf10 \
 	github.com/pmezard/go-difflib								 v1.0.0 \
@@ -70,13 +71,14 @@ MODGO_MODULES =	\
 	github.com/rwcarlsen/goexif								 v0.0.0-20190401172101-9e8deecbddbd \
 	github.com/sirupsen/logrus								 v1.10.2 \
 	github.com/sorairolake/lzip-go								 v0.3.8 \
-	github.com/spf13/afero									 v1.15.0 \
+	github.com/spf13/afero									 v1.16.1 \
 	github.com/spiffe/go-spiffe/v2								 v2.6.0 \
 	github.com/stangelandcl/ppmd								 v0.1.1 \
 	github.com/stretchr/objx								 v0.5.2 \
 	github.com/stretchr/testify								 v1.12.1 \
-	github.com/ulikunitz/xz									 v0.5.17 \
+	github.com/ulikunitz/xz									 v0.5.18 \
 	github.com/xyproto/randomstring								 v1.0.5 \
+	github.com/zeebo/xxh3									 v1.2.0 \
 	go.opentelemetry.io/auto/sdk								 v1.2.1 \
 	go.opentelemetry.io/contrib/detectors/gcp						 v1.38.0 \
 	go.opentelemetry.io/contrib/instrumentation/google.golang.org/grpc/otelgrpc		 v0.61.0 \
@@ -87,17 +89,17 @@ MODGO_MODULES =	\
 	go.opentelemetry.io/otel/sdk/metric							 v1.38.0 \
 	go.opentelemetry.io/otel/trace								 v1.38.0 \
 	go.yaml.in/yaml/v3									 v3.0.5 \
-	go4.org											 v0.0.0-20260112195520-a5071408f32f \
+	go4.org											 v0.0.0-20261028031214-ed6929a230fe \
 	golang.org/x/crypto									 v0.46.0 \
-	golang.org/x/mod									 v0.41.0 \
+	golang.org/x/mod									 v0.43.0 \
 	golang.org/x/net									 v0.48.0 \
 	golang.org/x/oauth2									 v0.34.0 \
-	golang.org/x/sync									 v0.24.0 \
-	golang.org/x/sys									 v0.49.0 \
-	golang.org/x/term									 v0.47.0 \
-	golang.org/x/text									 v0.43.0 \
+	golang.org/x/sync									 v0.25.0 \
+	golang.org/x/sys									 v0.51.0 \
+	golang.org/x/term									 v0.49.0 \
+	golang.org/x/text									 v0.45.0 \
 	golang.org/x/time									 v0.14.0 \
-	golang.org/x/tools									 v0.51.0 \
+	golang.org/x/tools									 v0.53.0 \
 	golang.org/x/xerrors									 v0.0.0-20191204190536-9bdfabe68543 \
 	google.golang.org/api									 v0.259.0 \
 	google.golang.org/genproto								 v0.0.0-20251202230838-ff82c1b0f217 \
@@ -114,11 +116,12 @@ MODGO_MODFILES =	\
 	github.com/bodgit/sevenzip		 v1.6.1 \
 	github.com/clipperhouse/uax29/v2	 v2.2.0 \
 	github.com/davecgh/go-spew		 v1.1.0 \
-	github.com/dlclark/regexp2/v2		 v2.2.1 \
+	github.com/dlclark/regexp2/v2		 v2.10.1 \
 	github.com/fatih/color			 v1.9.0 \
 	github.com/google/go-cmp		 v0.5.5 \
 	github.com/klauspost/compress		 v1.18.0 \
 	github.com/klauspost/compress		 v1.19.0 \
+	github.com/klauspost/compress		 v1.20.3 \
 	github.com/klauspost/compress		 v1.4.1 \
 	github.com/klauspost/pgzip		 v1.2.6 \
 	github.com/mattn/go-colorable		 v0.1.14 \
@@ -131,6 +134,7 @@ MODGO_MODFILES =	\
 	github.com/nwaples/rardecode/v2		 v2.2.0 \
 	github.com/pierrec/lz4/v4		 v4.1.22 \
 	github.com/pierrec/lz4/v4		 v4.1.27 \
+	github.com/spf13/afero			 v1.15.0 \
 	github.com/stretchr/objx		 v0.1.0 \
 	github.com/stretchr/objx		 v0.4.0 \
 	github.com/stretchr/objx		 v0.5.0 \
@@ -145,7 +149,9 @@ MODGO_MODFILES =	\
 	github.com/ulikunitz/xz			 v0.5.13 \
 	github.com/ulikunitz/xz			 v0.5.15 \
 	github.com/ulikunitz/xz			 v0.5.8 \
+	github.com/zeebo/xxh3			 v1.1.1-0.20261202184556-c6fdb4dbc380 \
 	go4.org					 v0.0.0-20230225012048-214862532bf5 \
+	go4.org					 v0.0.0-20260112195520-a5071408f32f \
 	golang.org/x/sync			 v0.19.0 \
 	golang.org/x/sync			 v0.22.0 \
 	golang.org/x/sys			 v0.0.0-20190222072716-a9d3bda3a223 \
@@ -156,12 +162,14 @@ MODGO_MODFILES =	\
 	golang.org/x/sys			 v0.29.0 \
 	golang.org/x/sys			 v0.30.0 \
 	golang.org/x/sys			 v0.40.0 \
+	golang.org/x/sys			 v0.41.0 \
 	golang.org/x/sys			 v0.42.0 \
+	golang.org/x/sys			 v0.44.0 \
 	golang.org/x/term			 v0.29.0 \
 	golang.org/x/text			 v0.22.0 \
-	golang.org/x/text			 v0.28.0 \
 	golang.org/x/text			 v0.29.0 \
 	golang.org/x/text			 v0.32.0 \
 	golang.org/x/text			 v0.40.0 \
+	golang.org/x/text			 v0.42.0 \
 	gopkg.in/yaml.v3			 v3.0.0-20200313102051-9f266ea9e77c
 
